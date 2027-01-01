@@ -1,5 +1,9 @@
 # CostFlow
 
+<p align="center">
+  <img src="./public/images/star_tab_large.png" alt="CostFlow" width="100%">
+</p>
+
 CostFlow is a multi-tenant AI API cost-control platform. Applications send
 requests through an authenticated proxy, while organization users manage
 agents, teams, budgets, provider keys, alerts, audits, and usage analytics
